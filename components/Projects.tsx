@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import SectionHeading from "@/components/SectionHeading";
 import { projects, type Project, type ProjectTag } from "@/data/projects";
 
@@ -143,7 +144,7 @@ function ProjectCard({
             ))}
           </ul>
 
-          {(project.link || project.videoLink) && (
+          {(project.link || project.videoLink || (project.caseStudy && project.slug)) && (
             <div className="mt-5 flex flex-wrap gap-3">
               {project.link && (
                 <a
@@ -165,6 +166,26 @@ function ProjectCard({
                     <path d="M5 12h14m-6-6 6 6-6 6" />
                   </svg>
                 </a>
+              )}
+              {project.caseStudy && project.slug && (
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-accent/40 bg-accent/10 px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent hover:bg-accent/20"
+                >
+                  Read the case study
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-4"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14m-6-6 6 6-6 6" />
+                  </svg>
+                </Link>
               )}
               {project.videoLink && (
                 <a

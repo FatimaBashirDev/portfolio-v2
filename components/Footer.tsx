@@ -98,7 +98,7 @@ export default function Footer() {
       <div className="relative mx-auto w-full max-w-7xl px-5 pb-10 pt-16 sm:px-8 lg:px-10">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
-            <a href="#home" className="flex items-center gap-3" aria-label={`${profile.name} — home`}>
+            <a href="/" className="flex items-center gap-3" aria-label={`${profile.name} — home`}>
               <span className="flex size-10 items-center justify-center rounded-xl bg-btn-gradient text-sm font-bold tracking-wide text-white shadow-lg shadow-accent/30">
                 {initials}
               </span>
@@ -143,7 +143,7 @@ export default function Footer() {
               {footer.quickLinksTitle}
             </h3>
             <ul className="mt-5 space-y-3">
-              {footer.quickLinks.map((link) => (
+              {profile.navLinks.map((link) => (
                 <li key={link.label}>
                   <a
                     href={link.href}

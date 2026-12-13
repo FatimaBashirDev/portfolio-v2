@@ -3,18 +3,12 @@
 import { useEffect, useState } from "react";
 import { profile } from "@/data/profile";
 
-const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "Specialities", href: "#specialities" },
-  { label: "Projects", href: "#projects" },
-  { label: "Outreach", href: "#outreach" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
-];
+const navLinks = profile.navLinks;
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const contactLink = navLinks[navLinks.length - 1];
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -33,7 +27,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex h-[72px] w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-10">
         <a
-          href="#home"
+          href="/"
           className="flex items-center gap-3"
           aria-label={`${profile.name} — home`}
           onClick={() => setOpen(false)}
@@ -57,10 +51,10 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#contact"
+            href={contactLink.href}
             className="rounded-full bg-btn-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/30 transition hover:-translate-y-0.5 hover:opacity-90"
           >
-            Contact
+            {contactLink.label}
           </a>
         </nav>
 
@@ -115,11 +109,11 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="#contact"
+            href={contactLink.href}
             onClick={() => setOpen(false)}
             className="mt-5 block rounded-full bg-btn-gradient py-3 text-center text-sm font-semibold text-white shadow-lg shadow-accent/30"
           >
-            Contact
+            {contactLink.label}
           </a>
         </nav>
       )}

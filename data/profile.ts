@@ -7,6 +7,14 @@ export const profile = {
     github: "https://github.com/FatimaBashirDev",
     cv: "/cv.pdf",
   },
+  navLinks: [
+    { label: "Home", href: "/" },
+    { label: "Specialities", href: "/#specialities" },
+    { label: "Projects", href: "/#projects" },
+    { label: "Outreach", href: "/#outreach" },
+    { label: "Experience", href: "/#experience" },
+    { label: "Contact", href: "/#contact" },
+  ],
   hero: {
     label: "B2B BUSINESS DEVELOPMENT & AI AUTOMATION",
     headline: "Hi, I'm Fatima Bashir",
@@ -17,7 +25,7 @@ export const profile = {
     availability: "Open to remote part-time sales, SDR and AI automation work.",
     badgeText: "AI + SALES • n8n • LEAD GEN •",
     photo: "/images/profile.jpeg",
-    primaryButton: { label: "View Projects", href: "#projects" },
+    primaryButton: { label: "View Projects", href: "/#projects" },
     secondaryButton: { label: "Download CV", href: "/cv.pdf" },
   },
   specialities: [
@@ -73,16 +81,9 @@ export const profile = {
     quickLinksTitle: "Quick links",
     resourcesTitle: "Resources",
     contactTitle: "Contact",
-    quickLinks: [
-      { label: "Home", href: "#home" },
-      { label: "Specialities", href: "#specialities" },
-      { label: "Projects", href: "#projects" },
-      { label: "Experience", href: "#experience" },
-      { label: "Contact", href: "#contact" },
-    ],
     resources: [
       { label: "Download CV", href: "/cv.pdf", download: true },
-      { label: "Portfolio", href: "#projects", download: false },
+      { label: "Portfolio", href: "/#projects", download: false },
     ],
     copyright: "© 2026 Fatima Bashir. All rights reserved.",
   },
