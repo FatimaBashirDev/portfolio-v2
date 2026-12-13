@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import Navbar from "@/components/Navbar";
-import { profile } from "@/data/profile";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -16,13 +15,13 @@ const description =
   "I generate and qualify leads, write cold email and LinkedIn outreach, and build n8n and LLM workflows that automate lead handling.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(profile.siteUrl),
+  metadataBase: new URL("https://portfolio-v2-one-inky-28.vercel.app"),
   title,
   description,
   openGraph: {
     title,
     description,
-    url: profile.siteUrl,
+    url: "https://portfolio-v2-one-inky-28.vercel.app",
     siteName: "Fatima Bashir",
     type: "website",
     images: [
