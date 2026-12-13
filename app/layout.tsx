@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk } from "next/font/google";
 import Navbar from "@/components/Navbar";
-import { profile } from "@/data/profile";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -11,9 +10,35 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
+const title = "Fatima Bashir | B2B Business Development & AI Automation";
+const description =
+  "I generate and qualify leads, write cold email and LinkedIn outreach, and build n8n and LLM workflows that automate lead handling.";
+
 export const metadata: Metadata = {
-  title: "Fatima Bashir | B2B Business Development & AI Automation",
-  description: profile.hero.description,
+  metadataBase: new URL("https://portfolio-2-sooty-nine.vercel.app"),
+  title,
+  description,
+  openGraph: {
+    title,
+    description,
+    url: "https://portfolio-2-sooty-nine.vercel.app",
+    siteName: "Fatima Bashir",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Fatima Bashir — B2B Business Development & AI Automation",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({

@@ -4,6 +4,7 @@
 // 1. Copy the template object below.
 // 2. Paste it into the `projects` array at the end, before the closing `];`.
 // 3. Change the values and save. The card + filter tabs update automatically.
+//    Tabs with no projects are hidden automatically.
 //
 // {
 //   title: "My New Project",
@@ -13,6 +14,9 @@
 //   image: "/images/my-project.png", // optional: omit for a gradient placeholder
 //   link: "https://example.com", // optional: omit for no button
 //   linkLabel: "Try live demo", // optional: defaults to "View case study"
+//   videoLink: "https://youtu.be/…", // optional: shows a second outlined button
+//   videoLabel: "Watch the demo video", // optional: defaults to "Watch the demo video"
+//   demoNote: "Demo only. …", // optional: small muted note under the buttons
 // },
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -26,6 +30,9 @@ export type Project = {
   image?: string;
   link?: string;
   linkLabel?: string;
+  videoLink?: string;
+  videoLabel?: string;
+  demoNote?: string;
 };
 
 export const projects: Project[] = [
@@ -38,26 +45,8 @@ export const projects: Project[] = [
     image: "/images/dental-workflow.png",
     link: "https://fatimabashir.app.n8n.cloud/form/f9ebed18-9dd6-4cf3-9be0-494db30f1bc4",
     linkLabel: "Try live demo",
-  },
-  {
-    title: "Cold Email Sequences for International Clinics",
-    tag: "Sales",
-    description:
-      "Built three-email sequences with dynamic variables for clinic clients across Australia, New Zealand, Ireland, South Africa and the UAE, pitching website development and SEO services.",
-    tools: ["Cold email", "Prospect research", "Follow-up management"],
-  },
-  {
-    title: "Lead Research & Qualification Process",
-    tag: "Sales",
-    description:
-      "Identified and qualified leads through online research, LinkedIn, Upwork and direct outreach, targeting international clients in different markets.",
-    tools: ["LinkedIn", "Upwork", "Google Sheets"],
-  },
-  {
-    title: "Proposal Writing & Upwork Profile Optimization",
-    tag: "Sales",
-    description:
-      "Wrote professional proposals and optimized profile visibility on Upwork, while keeping clients informed and bridging technical requirements and business solutions.",
-    tools: ["Upwork", "Proposals", "Client communication"],
+    videoLink: "https://youtu.be/KveNGL3tC2o",
+    videoLabel: "Watch the demo video",
+    demoNote: "Demo only. Please do not enter real names or medical details.",
   },
 ];

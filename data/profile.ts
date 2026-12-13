@@ -14,6 +14,7 @@ export const profile = {
       "I build AI automation workflows and run B2B outreach.",
     description:
       "B2B business development professional and BS Software Engineering student. I generate and qualify leads, write cold email and LinkedIn outreach, and build n8n + LLM workflows that automate lead handling.",
+    availability: "Open to remote part-time sales, SDR and AI automation work.",
     badgeText: "AI + SALES • n8n • LEAD GEN •",
     photo: "/images/profile.jpeg",
     primaryButton: { label: "View Projects", href: "#projects" },
@@ -62,7 +63,7 @@ export const profile = {
   ] as const,
   cta: {
     heading: "Have a lead process to automate?",
-    text: "Let's talk about outreach, lead handling or an AI workflow for your business.",
+    text: "Open to remote part-time work in sales development and AI automation. If your team replies to leads manually, I would like to hear how it works today.",
     buttonLabel: "Contact Now",
   },
   footerBio:

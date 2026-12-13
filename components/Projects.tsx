@@ -61,6 +61,7 @@ function ProjectCard({
   onEnlarge?: () => void;
 }) {
   const isExternal = project.link?.startsWith("http");
+  const isVideoExternal = project.videoLink?.startsWith("http");
 
   return (
     <article
@@ -142,26 +143,51 @@ function ProjectCard({
             ))}
           </ul>
 
-          {project.link && (
-            <a
-              href={project.link}
-              {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-              className="mt-5 inline-flex items-center gap-2 self-start rounded-full bg-btn-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition hover:-translate-y-0.5 hover:opacity-90"
-            >
-              {project.linkLabel ?? "View case study"}
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="size-4"
-                aria-hidden="true"
-              >
-                <path d="M5 12h14m-6-6 6 6-6 6" />
-              </svg>
-            </a>
+          {(project.link || project.videoLink) && (
+            <div className="mt-5 flex flex-wrap gap-3">
+              {project.link && (
+                <a
+                  href={project.link}
+                  {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="inline-flex items-center gap-2 rounded-full bg-btn-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition hover:-translate-y-0.5 hover:opacity-90"
+                >
+                  {project.linkLabel ?? "View case study"}
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-4"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14m-6-6 6 6-6 6" />
+                  </svg>
+                </a>
+              )}
+              {project.videoLink && (
+                <a
+                  href={project.videoLink}
+                  {...(isVideoExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.02] px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    className="size-4"
+                    aria-hidden="true"
+                  >
+                    <path d="M8 5.5v13l11-6.5-11-6.5Z" />
+                  </svg>
+                  {project.videoLabel ?? "Watch the demo video"}
+                </a>
+              )}
+            </div>
+          )}
+
+          {project.demoNote && (
+            <p className="mt-3 text-xs leading-relaxed text-muted">{project.demoNote}</p>
           )}
         </div>
       </div>
@@ -194,10 +220,12 @@ export default function Projects() {
     };
   }, [lightboxImage]);
 
+  const effectiveTab = tabs.includes(activeTab) ? activeTab : "All";
+
   const filteredProjects =
-    activeTab === "All"
+    effectiveTab === "All"
       ? projects
-      : projects.filter((project) => project.tag === activeTab);
+      : projects.filter((project) => project.tag === effectiveTab);
 
   return (
     <section id="projects" className="relative overflow-hidden py-24 lg:py-28">
@@ -212,7 +240,7 @@ export default function Projects() {
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
           {tabs.map((tab) => {
-            const isActive = tab === activeTab;
+            const isActive = tab === effectiveTab;
             return (
               <button
                 key={tab}
@@ -233,7 +261,7 @@ export default function Projects() {
 
         {filteredProjects.length > 0 ? (
           <div
-            key={activeTab}
+            key={effectiveTab}
             className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
           >
             {filteredProjects.map((project, index) => (

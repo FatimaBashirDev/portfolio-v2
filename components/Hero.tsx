@@ -84,6 +84,8 @@ export default function Hero() {
             {hero.description}
           </p>
 
+          <p className="mt-3 text-sm text-muted">{hero.availability}</p>
+
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href={hero.primaryButton.href}

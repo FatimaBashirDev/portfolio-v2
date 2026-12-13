@@ -7,6 +7,7 @@ const navLinks = [
   { label: "Home", href: "#home" },
   { label: "Specialities", href: "#specialities" },
   { label: "Projects", href: "#projects" },
+  { label: "Outreach", href: "#outreach" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
@@ -45,12 +46,12 @@ export default function Navbar() {
           </span>
         </a>
 
-        <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
-          {navLinks.slice(0, 4).map((link) => (
+        <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
+          {navLinks.slice(0, -1).map((link) => (
             <a
               key={link.label}
               href={link.href}
-              className="text-sm font-medium text-muted transition-colors hover:text-white"
+              className="whitespace-nowrap text-sm font-medium text-muted transition-colors hover:text-white"
             >
               {link.label}
             </a>
@@ -65,7 +66,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="flex size-10 items-center justify-center rounded-xl border border-line bg-card text-white md:hidden"
+          className="flex size-10 items-center justify-center rounded-xl border border-line bg-card text-white lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
@@ -101,7 +102,7 @@ export default function Navbar() {
       {open && (
         <nav
           aria-label="Mobile"
-          className="border-t border-line bg-page/95 px-5 pb-6 pt-2 backdrop-blur-md md:hidden"
+          className="border-t border-line bg-page/95 px-5 pb-6 pt-2 backdrop-blur-md lg:hidden"
         >
           {navLinks.map((link) => (
             <a
