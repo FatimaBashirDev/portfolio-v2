@@ -34,9 +34,27 @@ export async function generateMetadata({
     return { title: "Project not found | Fatima Bashir" };
   }
 
+  const title = `${project.caseStudy?.heading ?? project.title} | Fatima Bashir`;
+  const description = project.description;
+  const url = `${profile.siteUrl}/projects/${slug}`;
+
   return {
-    title: `${project.caseStudy?.heading ?? project.title} | Fatima Bashir`,
-    description: project.description,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: "Fatima Bashir",
+      type: "website",
+      images: project.image ? [{ url: project.image, alt: title }] : [],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: project.image ? [project.image] : [],
+    },
   };
 }
 

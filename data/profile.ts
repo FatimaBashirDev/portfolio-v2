@@ -2,6 +2,7 @@ export const profile = {
   name: "Fatima Bashir",
   role: "B2B Business Development & AI Automation",
   email: "fatihere75@gmail.com",
+  siteUrl: "https://portfolio-v2-one-inky-28.vercel.app",
   links: {
     linkedin: "https://linkedin.com/in/fatima-bashir-b9a538346",
     github: "https://github.com/FatimaBashirDev",
