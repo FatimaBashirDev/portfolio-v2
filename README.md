@@ -36,7 +36,7 @@ You only need to edit **one file**: `data/projects.ts`. No component changes.
   tools: ["LinkedIn", "Google Sheets"],     // shown as small badges
   image: "/images/my-project.png",          // optional — see notes
   link: "https://example.com",              // optional — omit for no button
-  linkLabel: "Try live demo",               // optional — default "View case study"
+  linkLabel: "View the project",           // optional — default "View case study"
 },
 ```
 

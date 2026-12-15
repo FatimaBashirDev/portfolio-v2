@@ -150,7 +150,7 @@ function ProjectCard({
                 <a
                   href={project.link}
                   {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                  className="inline-flex items-center gap-2 rounded-full bg-btn-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition hover:-translate-y-0.5 hover:opacity-90"
+                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-line bg-white/[0.02] px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
                 >
                   {project.linkLabel ?? "View case study"}
                   <svg
@@ -170,7 +170,7 @@ function ProjectCard({
               {project.caseStudy && project.slug && (
                 <Link
                   href={`/projects/${project.slug}`}
-                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-accent/40 bg-accent/10 px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent hover:bg-accent/20"
+                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-line bg-white/[0.02] px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
                 >
                   Read the case study
                   <svg
@@ -191,7 +191,7 @@ function ProjectCard({
                 <a
                   href={project.videoLink}
                   {...(isVideoExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                  className="inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.02] px-5 py-2.5 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
+                  className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-btn-gradient px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition hover:-translate-y-0.5 hover:opacity-90"
                 >
                   <svg
                     viewBox="0 0 24 24"

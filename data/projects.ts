@@ -14,7 +14,7 @@
 //   tools: ["n8n", "Gmail"],
 //   image: "/images/my-project.png", // optional: omit for a gradient placeholder
 //   link: "https://example.com", // optional: omit for no button
-//   linkLabel: "Try live demo", // optional: defaults to "View case study"
+//   linkLabel: "View the project", // optional: defaults to "View case study"
 //   videoLink: "https://youtu.be/…", // optional: shows a second outlined button
 //   videoLabel: "Watch the demo video", // optional: defaults to "Watch the demo video"
 //   demoNote: "Demo only. …", // optional: small muted note under the buttons
@@ -70,11 +70,8 @@ export const projects: Project[] = [
       "A workflow that classifies each patient message as Booking, Price, Complaint or Other, replies in the patient's language, saves the lead to Google Sheets, creates calendar events and alerts staff by email.",
     tools: ["n8n", "Groq", "Google Sheets", "Google Calendar", "Gmail"],
     image: "/images/dental-workflow.png",
-    link: "https://fatimabashir.app.n8n.cloud/form/f9ebed18-9dd6-4cf3-9be0-494db30f1bc4",
-    linkLabel: "Try live demo",
     videoLink: "https://youtu.be/KveNGL3tC2o",
     videoLabel: "Watch the demo video",
-    demoNote: "Demo only. Please do not enter real names or medical details.",
     caseStudy: {
       heading: "AI Lead Triage and Auto-Reply System for Dental Clinics",
       problem:
@@ -121,9 +118,6 @@ export const projects: Project[] = [
       "A workflow that scores each sales lead as Hot, Warm or Cold and drafts a follow-up email. Nothing is sent until I approve it.",
     tools: ["n8n", "Groq", "Google Sheets", "Google Calendar", "Gmail"],
     image: "/images/followup-workflow.png",
-    link: "https://fatimabashir.app.n8n.cloud/form/60eb73b5-b371-46fa-bf80-78add4baea2b",
-    linkLabel: "Try live demo",
-    demoNote: "Demo only. Please use sample data, not real contact details.",
     videoLink: "https://youtu.be/fW7bBblP4Sw",
     videoLabel: "Watch the demo video",
     caseStudy: {

@@ -34,7 +34,7 @@ Research -> Qualify -> Outreach -> Follow-up -> Book meeting -> Automate
 - description: A workflow that classifies each patient message as Booking, Price, Complaint or Other, replies in the patient's language, saves the lead to Google Sheets, creates calendar events and alerts staff by email.
 - highlights: Tested with realistic messages and fixed four bugs, including a classifier that mislabeled leads and an AI reply that invented a price. Added an error workflow that emails the exact failing step.
 - tools: n8n, Groq, Google Sheets, Google Calendar, Gmail
-- links: Live demo and case study (use existing links from https://portfolio-14xh.vercel.app)
+- links: Demo video and case study (use existing links from https://portfolio-14xh.vercel.app)
 
 ### Project 2
 - tag: Sales

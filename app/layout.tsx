@@ -20,7 +20,8 @@ export const metadata: Metadata = {
   description,
   openGraph: {
     title,
-    description,
+    description:
+      "AI automation workflows and B2B outreach. See the demo videos and case studies.",
     url: "https://portfolio-v2-one-inky-28.vercel.app",
     siteName: "Fatima Bashir",
     type: "website",

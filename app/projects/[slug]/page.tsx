@@ -161,7 +161,7 @@ export default async function ProjectPage({
               <a
                 href={project.link}
                 {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-btn-gradient px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition hover:-translate-y-0.5 hover:opacity-90"
+                className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-line bg-white/[0.02] px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
               >
                 {project.linkLabel ?? "View case study"}
                 <svg
@@ -182,7 +182,7 @@ export default async function ProjectPage({
               <a
                 href={project.videoLink}
                 {...(isVideoExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-line bg-white/[0.02] px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
+                className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-btn-gradient px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-accent/25 transition hover:-translate-y-0.5 hover:opacity-90"
               >
                 <svg viewBox="0 0 24 24" fill="currentColor" className="size-4" aria-hidden="true">
                   <path d="M8 5.5v13l11-6.5-11-6.5Z" />
